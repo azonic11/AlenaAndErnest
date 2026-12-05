@@ -489,6 +489,7 @@
     '12–13 июня, с ночёвкой': 'yes with accomodation',
     'не сможем': 'no'
   };
+  
 
   // ===== Языки: русский по умолчанию; литовский по кнопке LT, по ссылке с #lt или ?lang=lt =====
   const LT = {
@@ -675,6 +676,7 @@
     try{
       const params = new URLSearchParams();
       params.append(ENTRY.name, data.get('name'));
+      params.append(ENTRY.zags, data.get('zags'));
       params.append(ENTRY.cottage, COTTAGE_ANSWERS[data.get('cottage')] || data.get('cottage'));
       params.append(ENTRY.count, data.get('count'));
       const confirmationLabel = isFinal ? '[Final confirmation]' : '[Preliminary confirmation]';
